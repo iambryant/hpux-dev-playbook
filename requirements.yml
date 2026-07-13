@@ -1,0 +1,5 @@
+---
+collections:
+  - name: iambryant.hpux
+    source: https://github.com/iambryant/ansible-collection-hpux
+    type: git

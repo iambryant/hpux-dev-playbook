@@ -1,0 +1,6 @@
+---
+- name: "Deploy Integrity VM"
+  hosts: hypervisors
+  become: true
+  roles:
+    - iambryant.hpux.integrity_vm
